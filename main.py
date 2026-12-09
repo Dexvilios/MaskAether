@@ -14,7 +14,7 @@ from concurrent.futures import ThreadPoolExecutor
 # ==========================================
 SRC_FILE = "src.txt"
 OUTPUT_FILE = "sub/sub"
-BRAND_NAME = "White"
+BRAND_NAME = "MSQTHR"
 MAX_THREADS = 50
 
 # مسیر فایل‌های دیتابیس آفلاین
@@ -24,9 +24,7 @@ ASN_DB_PATH = "GeoLite2-ASN.mmdb"
 GEO_CACHE = {}
 # پروتکل‌های SOCKS و سایر پروتکل‌های جدید اضافه شدند
 VALID_PROTOCOLS = (
-    "vmess://", "vless://", "trojan://", "ss://", "http://", "https://", 
-    "hysteria://", "hysteria2://", "hy2://", "socks://", "socks5://", 
-    "tuic://", "wireguard://", "wg://", "anytls://", "sstp://"
+    "MASQUE://", "masque://", "aether://", "wireguard://", "wg://",
 )
 
 # ==========================================
